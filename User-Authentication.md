@@ -1,5 +1,3 @@
-# User Authentication
-
 1. **Design User Pydantic Model**: Create a User model with fields like `username`, `email`, `hashed_password`, and `is_admin`. 
 
 2. **Password Hashing**: Implement a password hashing function using a library like Passlib or Bcrypt. Whenever you save a user's password, don't store it in plain text, but as a hash.
